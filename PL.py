@@ -1,4 +1,4 @@
-"""A small, polished list-note desktop app."""
+
 
 import argparse
 import os
